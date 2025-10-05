@@ -1,0 +1,6 @@
+# Angular cache folder
+.angular/cache
+
+# Other common Angular folders to ignore
+/dist
+/node_modules
