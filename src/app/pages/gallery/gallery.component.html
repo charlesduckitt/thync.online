@@ -1,0 +1,152 @@
+<div class="gallery-container" [@galleryAnimation]>
+  <!-- Hero Section -->
+  <section class="gallery-hero section-padding">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Strategic Digital Showcase</h1>
+        <p class="hero-subtitle">
+          A curated collection showcasing the intersection of strategic thinking, precision engineering, 
+          and elegant solutions. Each piece represents our philosophy of thoughtful digital craftsmanship.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter Section -->
+  <section class="filter-section">
+    <div class="container">
+      <div class="filter-controls fade-in">
+        <button 
+          *ngFor="let category of categories" 
+          class="filter-btn"
+          [class.active]="selectedCategory === category"
+          (click)="filterGallery(category)"
+        >
+          {{ category }}
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Grid -->
+  <section class="gallery-section section-padding">
+    <div class="container">
+      <div class="gallery-grid">
+        <div 
+          *ngFor="let item of filteredItems; trackBy: trackByTitle" 
+          class="gallery-item chess-card"
+        >
+          <div class="item-image">
+            <img [src]="item.image" [alt]="item.title" class="gallery-img">
+            <div class="item-overlay">
+              <div class="overlay-content">
+                <div class="category-tag">{{ item.category }}</div>
+                <h3>{{ item.title }}</h3>
+                <p>{{ item.description }}</p>
+                <div class="strategic-icon">♔</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy Section -->
+  <section class="gallery-philosophy section-padding">
+    <div class="container">
+      <div class="philosophy-content">
+        <div class="philosophy-text fade-in">
+          <h2>Visual Strategy in Action</h2>
+          <p>
+            Each image in our gallery represents more than aesthetic appeal—it embodies strategic thinking made visual. 
+            Like chess, great digital solutions require seeing patterns, anticipating moves, and positioning for long-term success.
+          </p>
+          <p>
+            Our work reflects this same principle: every pixel placed with purpose, every interaction designed with intention, 
+            every system built to endure and evolve.
+          </p>
+        </div>
+        <div class="philosophy-visual fade-in">
+          <div class="chess-showcase">
+            <div class="showcase-piece master">♔</div>
+            <div class="showcase-piece strategist">♕</div>
+            <div class="showcase-piece executor">♖</div>
+            <div class="showcase-lines"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities Section -->
+  <section class="capabilities-section section-padding">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Strategic Capabilities Showcase</h2>
+        <p>The building blocks of exceptional digital experiences</p>
+      </div>
+      
+      <div class="capabilities-grid">
+        <div class="capability-card chess-card fade-in geometric-lift">
+          <div class="capability-icon">♜</div>
+          <h3>Complex Platform Integration</h3>
+          <p>
+            National-level systems that unify diverse technologies, manage distributed access, 
+            and operate reliably under significant load.
+          </p>
+        </div>
+        
+        <div class="capability-card chess-card fade-in geometric-lift">
+          <div class="capability-icon">♞</div>
+          <h3>Performance Engineering</h3>
+          <p>
+            Speed optimization, infrastructure design, and Core Web Vitals compliance 
+            that transforms user experience and search visibility.
+          </p>
+        </div>
+        
+        <div class="capability-card chess-card fade-in geometric-lift">
+          <div class="capability-icon">♝</div>
+          <h3>Workflow Automation</h3>
+          <p>
+            Custom ERP modules, intelligent automation pipelines, and knowledge systems 
+            that reduce friction and amplify human potential.
+          </p>
+        </div>
+        
+        <div class="capability-card chess-card fade-in geometric-lift">
+          <div class="capability-icon">♛</div>
+          <h3>Strategic Architecture</h3>
+          <p>
+            Long-term digital strategy, technology roadmaps, and architectural decisions 
+            that position businesses for sustainable growth.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="gallery-cta section-padding">
+    <div class="container">
+      <div class="cta-content fade-in">
+        <h2>Ready to Create Something Exceptional?</h2>
+        <p>
+          Let's discuss how strategic digital engineering can transform your business vision into reality. 
+          Every great project begins with understanding, planning, and precise execution.
+        </p>
+        <div class="cta-actions">
+          <a href="/contact" class="cta-primary">
+            <span>Start Your Project</span>
+            <span class="chess-icon">♔</span>
+          </a>
+          <a href="/services" class="cta-secondary">
+            <span>Our Process</span>
+            <span class="chess-icon">♕</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Thync Pro - Strategic Digital Engineering</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Strategic Digital Engineering for Businesses That Refuse Mediocrity"
+    />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <form
+      class="strategic-form chess-card"
+      action="https://formspree.io/f/xyzngpoa"
+      method="POST"
+    >
+      <div class="form-header">
+        <h3>Project Inquiry</h3>
+        <p>Let's discuss your strategic digital needs</p>
+      </div>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="name">Name *</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            class="form-input"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            class="form-input"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" class="form-input" />
+        </div>
+
+        <div class="form-group">
+          <label for="projectType">Project Type</label>
+          <select id="projectType" name="projectType" class="form-select">
+            <option value="">Select a project type</option>
+            <option value="Web Development">Web Development</option>
+            <option value="App Development">App Development</option>
+            <option value="ERP System">ERP System</option>
+            <option value="Performance Optimization">
+              Performance Optimization
+            </option>
+            <option value="Strategic Advisory">Strategic Advisory</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="budget">Budget Range</label>
+          <select id="budget" name="budget" class="form-select">
+            <option value="">Select budget range</option>
+            <option value="Under $10K">Under $10K</option>
+            <option value="$10K - $25K">$10K - $25K</option>
+            <option value="$25K - $50K">$25K - $50K</option>
+            <option value="$50K - $100K">$50K - $100K</option>
+            <option value="$100K+">$100K+</option>
+            <option value="Let's Discuss">Let's Discuss</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="message">Project Details *</label>
+        <textarea
+          id="message"
+          name="message"
+          required
+          rows="6"
+          class="form-textarea"
+          placeholder="Tell us about your project, challenges, and goals. The more detail you provide, the better we can understand your needs."
+        ></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="submit-btn cta-primary">
+          <span>Send Message</span>
+          <span class="chess-icon">♔</span>
+        </button>
+      </div>
+    </form>
+    <app-root></app-root>
+  </body>
+</html>

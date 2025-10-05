@@ -1,0 +1,24 @@
+<nav class="strategic-navigation" [class.scrolled]="isScrolled" [@navAnimation]>
+  <!-- Logo -->
+  <div class="nav-logo">
+    <img src="assets/Thync logo.png" alt="Thync Logo" class="logo-image">
+  </div>
+  
+  <!-- Navigation Items -->
+  <div class="nav-items">
+    <div 
+      *ngFor="let item of navigationItems; trackBy: trackByPath" 
+      class="nav-item"
+      [class.active]="isActive(item.path)"
+      (click)="navigateTo(item.path)"
+      [title]="item.label"
+    >
+      <div class="chess-icon">{{ item.icon }}</div>
+      <div class="nav-label">{{ item.label }}</div>
+      <div class="nav-indicator"></div>
+    </div>
+  </div>
+  
+  <!-- Strategic Accent -->
+  <div class="strategic-accent"></div>
+</nav>

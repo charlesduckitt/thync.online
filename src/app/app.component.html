@@ -1,0 +1,27 @@
+<div class="app-container" [class.loading]="isLoading">
+  <!-- Loading Screen -->
+  <div class="loading-screen" *ngIf="isLoading">
+    <div class="loading-content">
+      <div class="chess-loader">
+        <div class="chess-piece"></div>
+        <div class="chess-piece"></div>
+        <div class="chess-piece"></div>
+      </div>
+      <h2 class="loading-text">Strategic Digital Engineering</h2>
+    </div>
+  </div>
+
+  <!-- Main Application -->
+  <div class="main-app" *ngIf="!isLoading">
+    <!-- Navigation -->
+    <app-navigation></app-navigation>
+    
+    <!-- Router Outlet with Animation -->
+    <main class="content-area" [@routeAnimation]="prepareRoute(outlet)">
+      <router-outlet #outlet="outlet"></router-outlet>
+    </main>
+    
+    <!-- Chess Pattern Background -->
+    <div class="chess-pattern"></div>
+  </div>
+</div>

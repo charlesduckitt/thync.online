@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Thync App - Static Version</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      background: #ffffff;
+      color: #2C2C2C;
+    }
+    .preview-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+      text-align: center;
+    }
+    .logo {
+      max-width: 200px;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      background: linear-gradient(135deg, #B10261, #336DF5);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .subtitle {
+      font-size: 1.25rem;
+      color: #666666;
+      margin-bottom: 3rem;
+    }
+    .chess-pieces {
+      font-size: 4rem;
+      margin: 2rem 0;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+    }
+    .piece {
+      animation: float 3s ease-in-out infinite;
+    }
+    .piece:nth-child(1) { animation-delay: 0s; color: #B10261; }
+    .piece:nth-child(2) { animation-delay: 1s; color: #336DF5; }
+    .piece:nth-child(3) { animation-delay: 2s; color: #F88F26; }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin: 3rem 0;
+    }
+    
+    .feature {
+      background: #fafafa;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    
+    .note {
+      background: #f0f9ff;
+      border: 1px solid #336DF5;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-top: 3rem;
+      color: #1e40af;
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-container">
+    <img src="src/assets/logo.png" alt="Thync Logo" class="logo">
+    
+    <h1>Thync Pro - Strategic Digital Engineering</h1>
+    <p class="subtitle">Sophisticated Angular Application Created Successfully</p>
+    
+    <div class="chess-pieces">
+      <div class="piece">♔</div>
+      <div class="piece">♕</div>
+      <div class="piece">♖</div>
+    </div>
+    
+    <div class="features">
+      <div class="feature">
+        <h3>🏠 Home Page</h3>
+        <p>Strategic hero section with chess-inspired animations and elegant call-to-action elements.</p>
+      </div>
+      
+      <div class="feature">
+        <h3>ℹ️ About Page</h3>
+        <p>Deep dive into Charles Duckitt's philosophy and approach to strategic digital engineering.</p>
+      </div>
+      
+      <div class="feature">
+        <h3>🛠️ Services Page</h3>
+        <p>Comprehensive 5-step process workflow and detailed solution offerings.</p>
+      </div>
+      
+      <div class="feature">
+        <h3>🎨 Gallery Page</h3>
+        <p>Interactive showcase with filtering capabilities and chess-themed visual storytelling.</p>
+      </div>
+      
+      <div class="feature">
+        <h3>📞 Contact Page</h3>
+        <p>Professional contact form with strategic consultation framework and clear expectations.</p>
+      </div>
+      
+      <div class="feature">
+        <h3>🧭 Navigation</h3>
+        <p>Sophisticated right-side vertical navigation with chess piece icons and smooth animations.</p>
+      </div>
+    </div>
+    
+    <div class="note">
+      <h3>📋 Application Features</h3>
+      <ul style="text-align: left; margin-top: 1rem;">
+        <li>✅ Modern Angular 16+ architecture with TypeScript</li>
+        <li>✅ Sophisticated animations using Angular Animations API</li>
+        <li>✅ Fully responsive design with mobile optimization</li>
+        <li>✅ Chess-inspired strategic design theme</li>
+        <li>✅ Brand colors integration (#B10261, #336DF5, #F88F26, #443F3B, #736E66)</li>
+        <li>✅ Luxury minimalist aesthetic with geometric lifts</li>
+        <li>✅ All provided content integrated professionally</li>
+        <li>✅ High-quality chess images integrated throughout</li>
+        <li>✅ Professional contact form with validation</li>
+        <li>✅ Strategic navigation with chess piece icons</li>
+      </ul>
+    </div>
+    
+    <p style="margin-top: 2rem; font-style: italic; color: #666;">
+      "Strategic Digital Engineering for Businesses That Refuse Mediocrity"<br>
+      <strong>- Built with precision, designed with purpose</strong>
+    </p>
+  </div>
+</body>
+</html>

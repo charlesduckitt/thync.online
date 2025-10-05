@@ -1,0 +1,221 @@
+<div class="services-container" [@processAnimation]>
+  <!-- Hero Section -->
+  <section class="services-hero section-padding">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Engineering with Intention</h1>
+          <p class="hero-subtitle">
+            We don't "offer services." We deliver systems with cause. Every project is a chance to eliminate friction, 
+            improve capacity, sharpen decisions. Each solution is a problem of clarity.
+          </p>
+        </div>
+        <div class="hero-visual">
+          <div class="strategic-chess-setup">
+            <div class="chess-piece strategic">♔</div>
+            <div class="chess-piece tactical">♕</div>
+            <div class="chess-piece analytical">♖</div>
+            <div class="connection-lines"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2>How We Build Systems That Work</h2>
+        <p>Our workflow is deliberate. Transparent. Designed so you know where things are, how decisions were made, and what comes next.</p>
+      </div>
+      
+      <div class="process-timeline">
+        <div 
+          *ngFor="let step of processSteps; trackBy: trackByStep; index as i" 
+          class="process-step"
+          [class.even]="i % 2 === 1"
+        >
+          <div class="step-number">
+            <span>{{ step.number }}</span>
+            <div class="chess-icon">{{ step.icon }}</div>
+          </div>
+          <div class="step-content chess-card">
+            <h3>{{ step.title }}</h3>
+            <p>{{ step.description }}</p>
+          </div>
+          <div class="step-connector" *ngIf="i < processSteps.length - 1"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions Section -->
+  <section class="solutions-section section-padding">
+    <div class="container">
+      <div class="section-header fade-in">
+        <h2>Solutions</h2>
+        <p>Engineering with Intention</p>
+      </div>
+      
+      <div class="solutions-grid">
+        <!-- Web & App Development -->
+        <div class="solution-card chess-card fade-in geometric-lift">
+          <div class="solution-header">
+            <div class="solution-icon">♜</div>
+            <h3>Web & App Development</h3>
+          </div>
+          <div class="solution-content">
+            <p class="solution-lead">Large-scale, mission critical, tightly integrated.</p>
+            <p>
+              We've built secure national-level platforms (e.g. a government system in Thailand) that unify payments, 
+              manage distributed user access, operate reliably under load. We work with core technologies 
+              (WordPress, PHP, JS/CSS/HTML) but build outwards: APIs, plugin development, custom modules.
+            </p>
+            <p class="solution-emphasis">Your app or site doesn't just exist—it connects, protects, evolves.</p>
+          </div>
+        </div>
+        
+        <!-- Performance & Infrastructure -->
+        <div class="solution-card chess-card fade-in geometric-lift">
+          <div class="solution-header">
+            <div class="solution-icon">♞</div>
+            <h3>Performance, Infrastructure & Security</h3>
+          </div>
+          <div class="solution-content">
+            <p class="solution-lead">An optimized site isn't a nice-to-have. It's the difference between being found—or ignored.</p>
+            <div class="performance-list">
+              <div class="performance-item">
+                <span class="bullet">•</span>
+                <span>Speed & Core Web Vitals compliance</span>
+              </div>
+              <div class="performance-item">
+                <span class="bullet">•</span>
+                <span>Server architecture & hosting strategy</span>
+              </div>
+              <div class="performance-item">
+                <span class="bullet">•</span>
+                <span>Caching, CDNs, front-end & back-end optimisations</span>
+              </div>
+              <div class="performance-item">
+                <span class="bullet">•</span>
+                <span>Security policies, monitoring, maintenance</span>
+              </div>
+            </div>
+            <p class="solution-emphasis">We aim for reliability, not surprises.</p>
+          </div>
+        </div>
+        
+        <!-- ERP & Automations -->
+        <div class="solution-card chess-card fade-in geometric-lift">
+          <div class="solution-header">
+            <div class="solution-icon">♝</div>
+            <h3>ERP, Automations & Workflow</h3>
+          </div>
+          <div class="solution-content">
+            <p class="solution-lead">You may have brilliant people on your team. But if systems are fragmented or repetitive, potential is wasted.</p>
+            <p>
+              We design internal systems + automation pipelines to reduce manual error, surface insights, 
+              free you to focus on what matters. From custom ticketing and knowledge-bases to fully tailored ERP modules.
+            </p>
+            <p class="solution-emphasis">Our aim is coherent, efficient operations.</p>
+          </div>
+        </div>
+        
+        <!-- Strategic Advisory -->
+        <div class="solution-card chess-card fade-in geometric-lift">
+          <div class="solution-header">
+            <div class="solution-icon">♛</div>
+            <h3>Strategic Digital Advisory</h3>
+          </div>
+          <div class="solution-content">
+            <p class="solution-lead">Technology decisions shape business outcomes for years to come.</p>
+            <p>
+              We provide strategic guidance on digital transformation, technology stack decisions, 
+              architecture planning, and long-term digital strategy. Clear insights, honest trade-offs, 
+              and roadmaps that align with business objectives.
+            </p>
+            <p class="solution-emphasis">Chart the digital curve instead of trailing it.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy Section -->
+  <section class="services-philosophy section-padding">
+    <div class="container">
+      <div class="philosophy-content">
+        <div class="philosophy-text fade-in">
+          <h2>Our Service Philosophy</h2>
+          <div class="philosophy-points">
+            <div class="philosophy-point">
+              <div class="point-icon">♔</div>
+              <div class="point-content">
+                <h3>Clarity First</h3>
+                <p>
+                  I treat each project as a problem of clarity. That starts with listening — not only to a brief, 
+                  but to the reality on the ground: how a site performs, how a workflow actually runs, 
+                  how a platform fits into day-to-day work. The aim is to understand before deciding.
+                </p>
+              </div>
+            </div>
+            
+            <div class="philosophy-point">
+              <div class="point-icon">♕</div>
+              <div class="point-content">
+                <h3>Visible Choices</h3>
+                <p>
+                  I favour solutions that make choices visible. That means naming assumptions, designing for predictable failure, 
+                  and keeping the surface simple so the underlying system can evolve. Good work is the sum of a few well-made decisions, 
+                  not a parade of features.
+                </p>
+              </div>
+            </div>
+            
+            <div class="philosophy-point">
+              <div class="point-icon">♖</div>
+              <div class="point-content">
+                <h3>Trusted Collaboration</h3>
+                <p>
+                  Most projects I run are tight and personal. When extra skill is required, I bring in a small group of trusted collaborators 
+                  — people whose standards match mine and whose craft is driven by the same sense of purpose. They're not a standing bench of contractors; 
+                  they join to solve the problem and then step back.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="philosophy-visual fade-in">
+          <div class="chess-strategy-board">
+            <img src="assets/chess-strategy.jpg" alt="Strategic Chess Planning" class="strategy-image">
+            <div class="strategy-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="services-cta section-padding">
+    <div class="container">
+      <div class="cta-content fade-in">
+        <h2>Ready to Engineer Your Digital Future?</h2>
+        <p>
+          Integrity means resisting the shortcuts that erode trust. Partnership means honest advice, clear trade-offs, 
+          and systems you can steward without calling a mystery helpdesk.
+        </p>
+        <div class="cta-actions">
+          <a href="/gallery" class="cta-primary">
+            <span>View Our Work</span>
+            <span class="chess-icon">♔</span>
+          </a>
+          <a href="/contact" class="cta-secondary">
+            <span>Discuss Your Project</span>
+            <span class="chess-icon">♕</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
